@@ -1,0 +1,1 @@
+{"build":{"builder":"NIXPACKS","buildCommand":"composer install --no-dev --optimize-autoloader"},"deploy":{"healthcheckPath":"/up","restartPolicyType":"ON_FAILURE"}}
